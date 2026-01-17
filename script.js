@@ -18,7 +18,7 @@ const characters = [
 //changes
 const brokenCharacters = [
   { id: 1, age: 23 },
-  { id: 2,name:"Darth Vader" },
+  { id: 2,age:45 },
   { id: 3, age: 23 },
 ];
 
